@@ -9,7 +9,7 @@ Currently working as a **Software Development Engineer at Connecticus Technologi
 ```javascript
 const gauri = {
   role: "Frontend Engineer",
-  experience: "2.8+ years",
+  experience: "3 years",
   location: "Pune, India",
 
   techStack: [
